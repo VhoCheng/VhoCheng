@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="36" viewBox="0 0 105 36" role="img" aria-label="PyTorch">
+<title>PyTorch</title>
+<defs><linearGradient id="cloud" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f2f9ff"/></linearGradient></defs>
+<rect x=".6" y=".6" width="103.8" height="34.8" rx="10.5" fill="url(#cloud)" stroke="#c9e0f2" stroke-width="1.2"/>
+<g transform="translate(9 6)"><path d="m12 .15-6.91 6.9a9.65 9.65 0 1 0 13.7 0l-1.73 1.76a7.17 7.17 0 1 1-10.21 0L12 3.67Z" fill="#ee4c2c"/><circle cx="15.57" cy="4.7" r="1.83" fill="#ee4c2c"/></g>
+<text x="38.5" y="23" font-family="Arial,Helvetica,sans-serif" fill="#183e68" font-size="14" font-weight="700" letter-spacing="-.15">PyTorch</text>
+</svg>

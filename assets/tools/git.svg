@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="36" viewBox="0 0 70 36" role="img" aria-label="Git">
+<title>Git</title>
+<defs><linearGradient id="cloud" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f2f9ff"/></linearGradient></defs>
+<rect x=".6" y=".6" width="68.8" height="34.8" rx="10.5" fill="url(#cloud)" stroke="#c9e0f2" stroke-width="1.2"/>
+<g transform="translate(9 6)"><g transform="rotate(45 12 12)"><rect x="3.66" y="3.66" width="16.68" height="16.68" rx="1.8" fill="#ef5234"/><path d="M3.66 9.15h12.3m-6.75 0 6.65 6.6" stroke="white" stroke-width="1.43"/><g fill="white"><circle cx="9.21" cy="9.15" r="1.81"/><circle cx="15.96" cy="9.15" r="1.81"/><circle cx="15.86" cy="15.75" r="1.81"/></g></g></g>
+<text x="38.5" y="23" font-family="Arial,Helvetica,sans-serif" fill="#183e68" font-size="14" font-weight="700" letter-spacing="-.15">Git</text>
+</svg>

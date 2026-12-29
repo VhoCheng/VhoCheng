@@ -1,176 +1,147 @@
-<div align="center">
+<p align="center">
+  <a href="https://vhocheng.github.io/"><img src="assets/grid-skyline.svg" width="100%" alt="Weihao Cheng (程炜豪) • VhoCheng • Power Systems × AI Agents" /></a>
+</p>
 
-<a href="https://vhocheng.github.io/"><img src="assets/header.svg" width="100%" alt="Weihao Cheng — Medical AI · Multimodal Learning · Agentic Reasoning" /></a>
+<p align="center">
+  <a href="https://vhocheng.github.io/"><img src="assets/links/home.svg" height="35" alt="Academic homepage" /></a>&nbsp;&nbsp;<a href="https://scholar.google.com/citations?user=Hi_tqZgAAAAJ"><img src="assets/links/scholar.svg" height="35" alt="Google Scholar" /></a>
+  <a href="https://orcid.org/0009-0009-1891-4760"><img src="assets/links/orcid.svg" height="35" alt="ORCID" /></a>&nbsp;&nbsp;<a href="mailto:weihao_cheng@hdu.edu.cn"><img src="assets/links/mail.svg" height="35" alt="Email Weihao Cheng" /></a>
+</p>
 
-<br />
+👋 Hi, I’m **Weihao Cheng (程炜豪)**, an undergraduate at **[Hangzhou Dianzi University](https://www.hdu.edu.cn/)**, Class of 2028.
 
-<a href="https://vhocheng.github.io/"><img src="https://img.shields.io/badge/Homepage-EAF2FF?style=flat-square&amp;logo=googlechrome&amp;logoColor=087EA4" alt="Homepage" /></a>
-<a href="https://scholar.google.com/citations?user=Hi_tqZgAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-EAF2FF?style=flat-square&amp;logo=googlescholar&amp;logoColor=087EA4" alt="Google Scholar" /></a>
-<a href="https://orcid.org/0009-0009-1891-4760"><img src="https://img.shields.io/badge/ORCID-EAF2FF?style=flat-square&amp;logo=orcid&amp;logoColor=7C3AED" alt="ORCID" /></a>
-<a href="mailto:weihao_cheng@hdu.edu.cn"><img src="https://img.shields.io/badge/Email-EAF2FF?style=flat-square&amp;logo=gmail&amp;logoColor=7C3AED" alt="Email Weihao Cheng" /></a>
+⚡ I use **power system analysis** to study how switching a line can limit load loss during **cascading failures**.
 
-**程炜豪 · Undergraduate Researcher · Hangzhou, China**
+🤖 I build **AI agents** that use **large language models** to explain grid restoration plans to operators.
 
-[Research](#research) · [Publications](#publications) · [Open Source](#open-source) · [Academic Service](#academic-service) · [GitHub Activity](#github-activity)
+## 🚀 Open-source grid projects
 
-</div>
+<p align="center">
+  <a href="https://github.com/VhoCheng/corrective-switching-cascade-bounds"><picture><source media="(max-width: 720px)" srcset="assets/power/cascade-compact.svg" /><img src="assets/power/cascade.svg" width="49%" alt="Cascade Risk Bounds — Compare unserved load under different switching actions and uncertain relay settings." /></picture></a>
+  <a href="https://github.com/VhoCheng/PhysChronoGrid-Agent"><picture><source media="(max-width: 720px)" srcset="assets/power/agent-compact.svg" /><img src="assets/power/agent.svg" width="49%" alt="PhysChronoGrid-Agent — Check restoration plans with AC power flow and draft operator notes." /></picture></a>
+  <br />
+  <a href="https://github.com/VhoCheng/DRAD-CF-MPC"><picture><source media="(max-width: 720px)" srcset="assets/power/defense-compact.svg" /><img src="assets/power/defense.svg" width="49%" alt="DRAD-CF-MPC — Compare how different defenses protect power service from malware." /></picture></a>
+  <a href="https://github.com/VhoCheng/GridChart"><picture><source media="(max-width: 720px)" srcset="assets/power/charts-compact.svg" /><img src="assets/power/charts.svg" width="49%" alt="GridChart — Check whether voltage and current plots could come from one meter." /></picture></a>
+</p>
 
-## About
+<p align="center">
+  <a href="https://github.com/VhoCheng/paired-cascade-certification" title="Replay a line outage on the IEEE 57-bus system">🧪&nbsp;IEEE&nbsp;57</a> ·
+  <a href="https://github.com/VhoCheng/Paper-List-for-CPPS-LLM-Agent" title="Reading list for LLM agents and power systems">📚&nbsp;Reading&nbsp;list</a> ·
+  <a href="https://github.com/VhoCheng?tab=repositories">🗂️&nbsp;All&nbsp;repos</a>
+</p>
 
-I am an undergraduate in the **School of Communication Engineering at Hangzhou Dianzi University** (2024–2028, expected), advised by **Huihui Ye, Haicheng Tu, and Feiwei Qin**. My research spans medical imaging, multimodal learning, and AI agents for healthcare.
+## 📖 Selected publications
 
-- **Ant Group · Ant Afu Health Business Group** — Intern; LLM Agents / Agentic Reasoning · Agent Benchmarks.
-- **JoVE · Guest Editor** — [AI in Medical Imaging Diagnostics: Reproducible Protocols from Data Curation to Clinical Validation](https://www.jove.com/cn/topical-collections/5797/artificial-intelligence-in-medical-imaging-diagnostics-reproducible-protocols-from-data-curation-to-clinical-validation).
-- **MICCAI 2026 · Reviewer Honorable Mention** — received during my sophomore year.
+⚡ **[Closed-loop delay-aware resilience assessment of cyber–physical power systems under cascading failures](https://www.sciencedirect.com/science/article/pii/S0951832026018697)**  
+Haicheng Tu, Zhange Chen, **Weihao Cheng**, Yongxiang Xia, Xuetao Yang  
+*Reliability Engineering & System Safety* · Vol. 282, 114067 · June 2027 issue · [DOI](https://doi.org/10.1016/j.ress.2026.114067)
 
-## Research
+🧠 **[Artificial Intelligence–Assisted Data Extraction With a Large Language Model](https://www.acpjournals.org/doi/full/10.7326/ANNALS-26-03992)**  
+Zekai Yu, **Weihao Cheng**  
+*Annals of Internal Medicine* · 179(12), 1816 · 2026 · Letter · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43186262/)
 
-<table>
-<tr>
-<td width="33%" valign="top"><h3>01 / Medical Imaging</h3><p>MRI reconstruction, cardiovascular AI, medical image analysis, and multimodal medical data.</p><sub>IMAGING → REPRESENTATION</sub></td>
-<td width="34%" valign="top"><h3>02 / Agentic Intelligence</h3><p>Healthcare LLMs, collaborative agents, clinical reasoning, and agent benchmarks.</p><sub>EVIDENCE → REASONING</sub></td>
-<td width="33%" valign="top"><h3>03 / Resilient Systems</h3><p>Intelligent big data analytics, cyber–physical power systems, and optimization.</p><sub>MODELING → DECISION</sub></td>
-</tr>
-</table>
+🔬 **[Integrating generative AI and physical tests to strengthen claims about emergent phenomena](https://doi.org/10.1073/pnas.2529610122)**  
+**Weihao Cheng**, Zekai Yu  
+*Proceedings of the National Academy of Sciences* (PNAS) · 122(47), e2529610122 · 2025 · Letter
 
-## Publications
+## 📝 Manuscripts
 
-Selected work from my [academic homepage](https://vhocheng.github.io/#publications). Publication types and submission status are listed separately.
+🛡️ **Safe-Guarded Counterfactual Defense for Malware-Resilient Cyber–Physical Power Systems**  
+**Weihao Cheng**, Haicheng Tu, Youjia Ling, Yongxiang Xia, Xi Chen  
+*IEEE Transactions on Network Science and Engineering* (TNSE) · **Major revision** · [Code ↗](https://github.com/VhoCheng/DRAD-CF-MPC)
 
-### Journal & conference work
-
-| Work | Venue / status | My role |
-| :--- | :--- | :--- |
-| [**PathLens**: A lightweight multimodal reasoner for in-depth pathology insights](https://doi.org/10.1016/j.knosys.2026.116261) | Knowledge-Based Systems · 2026 · Published | Co-author |
-| [**VeloSubspace**: Phase-Aware Training-Free Reconstruction for Highly Accelerated 4D Flow MRI](https://vhocheng.github.io/#paper-velosubspace) | MICCAI Workshop · CMRx4DFlow Challenge · 2026 · Accepted | First author |
-| [**MedCollab**: IBIS-Guided Multi-Agent Collaboration with Hierarchical Disease Relation Chains for Clinical Diagnosis](https://vhocheng.github.io/#paper-medcollab) | NLPCC · 2026 · Accepted | Co-author |
-| [**CardioTwin**: A Physio-GPM-Driven Multimodal Foundation Model and Causally Interpretable Fusion Framework for Cardiac Digital Twins](https://vhocheng.github.io/#paper-cardiotwin) | BME2026 · Conference abstract · Accepted for oral presentation | First author |
-
-### Submitted manuscripts
-
-- **[Trustworthy Cardiac Digital Twins: An Intended-Use Assurance Framework for Multimodal Modeling and Clinical Translation](https://vhocheng.github.io/#paper-tbme)**  
-  Weihao Cheng, Huihui Ye, and Huafeng Liu. Review manuscript submitted to **IEEE TBME**, 2026.
-- **[Safe-Guarded Counterfactual Defense for Malware-Resilient Cyber–Physical Power Systems](https://vhocheng.github.io/#paper-tnse)**  
-  Weihao Cheng, Haicheng Tu, Youjia Ling, Yongxiang Xia, and Xi Chen. Research manuscript submitted to **IEEE TNSE**, 2026.
-
-<sub>Submitted manuscripts have not yet been accepted.</sub>
+🌩️ **Bounding Cascading Failure Risk for Corrective Switching in Power Grids Under Uncertain Relay Settings**  
+**Weihao Cheng**, Haicheng Tu, Yongxiang Xia, Xuetao Yang  
+*Chaos, Solitons & Fractals* · **Submitted** · [Code ↗](https://github.com/VhoCheng/corrective-switching-cascade-bounds)
 
 <details>
-<summary><b>Letters &amp; commentary · PNAS, Radiology, and clinical journals</b></summary>
+<summary>🧬 <b>More papers and projects in medical AI</b></summary>
 
-- **[Integrating Artificial Intelligence Into Endoscopy Education: Evidence, Gaps, and Future Directions](https://doi.org/10.1111/den.70114)**  
-  Digestive Endoscopy · 2026 · Letter to the Editor · First & corresponding author.
-- **[Advancing personalized risk assessment in post-TIPS hepatic encephalopathy: insights and future directions](https://doi.org/10.1007/s12072-026-11043-1)**  
-  Hepatology International · 2026 · Letter to the Editor · First author.
-- **[Artificial intelligence-assisted CCTA for coronary stenosis detection: Diagnostic promise, methodological nuances, and directions for clinical translation](https://doi.org/10.1016/j.ejrad.2026.112670)**  
-  European Journal of Radiology · 2026 · Letter to the Editor · First & corresponding author.
-- **[Domain-Specific LLMs in Radiology: Considerations for Cross-Site and Temporal Robustness](https://doi.org/10.1148/radiol.252758)**  
-  Radiology · 2026 · Letter to the Editor · First author.
-- **[Integrating generative AI and physical tests to strengthen claims about emergent phenomena](https://doi.org/10.1073/pnas.2529610122)**  
-  PNAS · 2025 · Letter to the Editor · First author.
+I also work on MRI reconstruction, multimodal diagnosis and clinical reasoning.
+
+- **[VeloSubspace: Phase-Aware Training-Free Reconstruction for Highly Accelerated 4D Flow MRI](https://vhocheng.github.io/#paper-velosubspace)** · MICCAI Workshop, CMRx4DFlow Challenge, 2026 · Accepted · First author
+- **[MedCollab: IBIS-Guided Multi-Agent Collaboration with Hierarchical Disease Relation Chains for Clinical Diagnosis](https://vhocheng.github.io/#paper-medcollab)** · NLPCC 2026 · Accepted · Co-author
+- **[PathLens: A lightweight multimodal reasoner for in-depth pathology insights](https://doi.org/10.1016/j.knosys.2026.116261)** · Knowledge-Based Systems, 2026 · Co-author
+- **[CardioTwin: A Physio-GPM-Driven Multimodal Foundation Model and Causally Interpretable Fusion Framework for Cardiac Digital Twins](https://vhocheng.github.io/#paper-cardiotwin)** · BME2026 · Abstract accepted for oral presentation · First author
+- **[Trustworthy Cardiac Digital Twins: An Intended-Use Assurance Framework for Multimodal Modeling and Clinical Translation](https://vhocheng.github.io/#paper-tbme)** · Review manuscript submitted to IEEE Transactions on Biomedical Engineering · First author
+
+**Code** &nbsp; [PathLens](https://github.com/HovChen/PathLens) · [IschemoAgents](https://github.com/VhoCheng/IschemoAgents) · [MedScope](https://github.com/VhoCheng/MedScope) · [DentVision](https://github.com/VhoCheng/DentVision) · [AI Agent References](https://github.com/VhoCheng/AIAgent-References) · [Medical Reasoning LLMs](https://github.com/HovChen/Paper-List-for-Medical-Reasoning-Large-Language-Models)
 
 </details>
 
-## Open Source
-
-<table>
-<tr>
-<td width="50%" valign="top"><h3><a href="https://github.com/hovchen/PathLens">PathLens ↗</a></h3><p>A lightweight multimodal reasoner for in-depth pathology insights.</p><sub>MULTIMODAL REASONING · PATHOLOGY</sub></td>
-<td width="50%" valign="top"><h3><a href="https://github.com/VhoCheng/IschemoAgents">IschemoAgents ↗</a></h3><p>Mechanism-constrained multi-agent ECG–imaging intelligence for early myocardial ischemia.</p><sub>ECG + IMAGING · COLLABORATIVE AGENTS</sub></td>
-</tr>
-<tr>
-<td valign="top"><h3><a href="https://github.com/VhoCheng/MedScope">MedScope ↗</a></h3><p>A lightweight benchmark for evaluating open-source LLMs on medical question answering.</p><sub>MEDICAL QA · EVALUATION</sub></td>
-<td valign="top"><h3><a href="https://github.com/VhoCheng/DentVision">DentVision ↗</a></h3><p>Deep learning for dental cavity detection in intraoral images.</p><sub>COMPUTER VISION · DENTAL IMAGING</sub></td>
-</tr>
-<tr>
-<td valign="top"><h3><a href="https://github.com/VhoCheng/AIAgent-References">AIAgent-References ↗</a></h3><p>Research, projects, and resources on agentic AI in healthcare.</p><sub>OPEN KNOWLEDGE · HEALTHCARE AGENTS</sub></td>
-<td valign="top"><h3><a href="https://github.com/HovChen/Paper-List-for-Medical-Reasoning-Large-Language-Models">Medical Reasoning LLMs ↗</a></h3><p>A curated reading list on medical reasoning with large language models.</p><sub>READING LIST · MEDICAL REASONING</sub></td>
-</tr>
-</table>
-
-## Academic Service
-
-| Role | Community |
-| :--- | :--- |
-| **Guest Editor** | [JoVE topical collection on AI in medical imaging diagnostics](https://www.jove.com/cn/topical-collections/5797/artificial-intelligence-in-medical-imaging-diagnostics-reproducible-protocols-from-data-curation-to-clinical-validation) · [Editor profile](https://www.jove.com/cn/topical-collections/editor/8992/weihao-cheng) |
-| **Conference Reviewer** | ICLR 2027 · MICCAI 2026 (Honorable Mention) · NLPCC 2026 · CTESP 2026 · IEEE ICHI 2026 |
-| **Journal Reviewer** | World Journal of Gastrointestinal Surgery · World Journal of Psychiatry · World Journal of Gastroenterology |
-| **Student Member** | CCF · CIC · CMES · CAAI · CSIG · CSBME |
-
 <details>
-<summary><b>Selected honors, credentials &amp; experience</b></summary>
+<summary>💬 <b>Letters in Radiology and other clinical journals</b></summary>
 
-- **National Second Prize · Team Leader**, China Undergraduate Mechanical Engineering Innovation & Creativity Competition, Intelligent Manufacturing Competition, 2026.
-- **“Qiuxin Star”**, Youth Hangdian Top 100 Outstanding Students; the only sophomore recipient in the School.
-- **Project Leader**, National Undergraduate Innovation and Entrepreneurship Training Program, 2026.
-- **Large Language Model Development Engineer**, Datawhale / Inspur Information.
-- **HarmonyOS Application Developer — Foundation Certification**, Huawei Developers.
-- **Artificial Intelligence Trainer — Junior & Advanced**, Alibaba DAMO Academy / Alibaba Cloud training and assessment.
-- **Zhejiang Provincial Computer Rank Examination** — Level 2 (Python Programming); Level 3 (Computer Network Technology and Applications).
-- Campus outreach with **NetEase Games, Xiaohongshu, Tonghuashun, and GoodWe**; internship/training experience with **Chaoxing Xuexitong and Gaotu**.
+- [Domain-Specific LLMs in Radiology: Considerations for Cross-Site and Temporal Robustness](https://doi.org/10.1148/radiol.252758) · Radiology, 2026 · First author
+- [Integrating Artificial Intelligence Into Endoscopy Education: Evidence, Gaps, and Future Directions](https://doi.org/10.1111/den.70114) · Digestive Endoscopy, 2026 · First and corresponding author
+- [Advancing personalized risk assessment in post-TIPS hepatic encephalopathy: insights and future directions](https://doi.org/10.1007/s12072-026-11043-1) · Hepatology International, 2026 · First author
+- [Artificial intelligence-assisted CCTA for coronary stenosis detection: Diagnostic promise, methodological nuances, and directions for clinical translation](https://doi.org/10.1016/j.ejrad.2026.112670) · European Journal of Radiology, 2026 · First and corresponding author
 
-[Full experience & credentials →](https://vhocheng.github.io/#experience)
+[Publication archive ↗](https://vhocheng.github.io/#publications)
 
 </details>
 
-## Tools & Frameworks
+## 🎓 Experience & service
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,pytorch,git,docker,linux&amp;theme=light" alt="Python, PyTorch, Git, Docker, Linux" />
-<br /><br />
-<img src="https://img.shields.io/badge/Hugging_Face-EAF2FF?style=flat-square&amp;logo=huggingface&amp;logoColor=FFD21E" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/LangChain-EAF2FF?style=flat-square&amp;logo=langchain&amp;logoColor=087EA4" alt="LangChain" />
-</div>
+📍 **Hangzhou, China** · School of Communication Engineering, HDU · 2024–2028 (expected)  
+My advisors are **Huihui Ye**, **Haicheng Tu** and **Feiwei Qin**.
 
-## GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/VhoCheng?tab=repositories"><img src="assets/cards/overview.svg" width="100%" alt="GitHub contribution and repository statistics, with update date" /></a>
-
-<br />
-
-<img src="assets/cards/activity.svg" width="100%" alt="Monthly GitHub contributions over the displayed calendar window" />
+- 💻 **Ant Group** · Intern at Ant Afu Health Business Group, working on LLM agents, reasoning and evaluation.
+- 🏅 **MICCAI 2026** · I received a Reviewer Honorable Mention in my sophomore year.
+- 📚 **JoVE** · Guest editor for [AI in medical imaging diagnostics](https://www.jove.com/cn/topical-collections/5797/artificial-intelligence-in-medical-imaging-diagnostics-reproducible-protocols-from-data-curation-to-clinical-validation) · [Editor profile ↗](https://www.jove.com/cn/topical-collections/editor/8992/weihao-cheng)
+- 🔍 **Conference reviewer** · ICLR 2027 · MICCAI 2026 · NLPCC 2026 · CTESP 2026 · IEEE ICHI 2026
 
 <details>
-<summary>Contribution streak</summary>
-<br />
+<summary>🏆 <b>Honors, project leadership and academic memberships</b></summary>
 
-<img src="https://streak-stats.demolab.com?user=VhoCheng&amp;theme=default&amp;hide_border=true&amp;background=F8FBFF&amp;ring=8B5CF6&amp;fire=0891B2&amp;currStreakLabel=087EA4" width="70%" alt="GitHub contribution streak" />
+- **National Second Prize, team leader** · China Undergraduate Mechanical Engineering Innovation & Creativity Competition, Intelligent Manufacturing Competition, 2026
+- **“Qiuxin Star”** · Youth Hangdian Top 100 Outstanding Students · The only sophomore recipient in my school
+- **Project leader** · National Undergraduate Innovation and Entrepreneurship Training Program, 2026
+- **Journal reviewer** · World Journal of Gastrointestinal Surgery · World Journal of Psychiatry · World Journal of Gastroenterology
+- **Student member** · CCF · CIC · CMES · CAAI · CSIG · CSBME
 
 </details>
 
-</div>
+<details>
+<summary>🎖️ <b>Professional credentials and campus experience</b></summary>
 
-### Contribution Snake
+- **Large Language Model Development Engineer** · Datawhale and Inspur Information
+- **HarmonyOS Application Developer** · Foundation Certification, Huawei Developers
+- **Artificial Intelligence Trainer** · Junior and Advanced, Alibaba DAMO Academy and Alibaba Cloud
+- **Zhejiang Provincial Computer Rank Examination** · Level 2 in Python programming and Level 3 in computer networks
+- **Campus outreach** · NetEase Games, Xiaohongshu, Tonghuashun and GoodWe
+- **Internships and training** · Chaoxing Xuexitong and Gaotu
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VhoCheng/VhoCheng/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VhoCheng/VhoCheng/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Animated snake following my GitHub contribution calendar" src="https://raw.githubusercontent.com/VhoCheng/VhoCheng/output/github-contribution-grid-snake.svg" />
-</picture>
+[Experience and credentials ↗](https://vhocheng.github.io/#experience)
 
-<sub>A year of contributions, one square at a time.</sub>
-</div>
+</details>
 
-### Visitors & Connections
+## 🛠️ Tools & frameworks
 
-<div align="center">
+<p align="center">
+  <img src="assets/tools/python.svg" height="36" alt="Python" />
+  <img src="assets/tools/pytorch.svg" height="36" alt="PyTorch" />
+  <img src="assets/tools/huggingface.svg" height="36" alt="Hugging Face" />
+  <img src="assets/tools/langchain.svg" height="36" alt="LangChain" />
+  <img src="assets/tools/git.svg" height="36" alt="Git" />
+  <img src="assets/tools/docker.svg" height="36" alt="Docker" />
+  <img src="assets/tools/linux.svg" height="36" alt="Linux" />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=VhoCheng&amp;label=PROFILE+VIEWS&amp;color=0e7490&amp;style=for-the-badge" alt="Profile view counter" />
-<img src="https://visitor-badge.laobi.icu/badge?page_id=VhoCheng.VhoCheng&amp;left_color=%2364748B&amp;right_color=%237C3AED" alt="Visitor counter" />
-<a href="https://github.com/VhoCheng?tab=followers"><img src="https://img.shields.io/github/followers/VhoCheng?label=Followers&amp;style=for-the-badge&amp;color=7C3AED&amp;labelColor=64748B" alt="GitHub followers" /></a>
+## 📊 GitHub activity
 
-<sub>View counters are supplied by separate services and may differ.</sub>
+<p align="center">
+  <a href="https://github.com/VhoCheng?tab=overview"><picture><source media="(max-width: 720px)" srcset="assets/activity-compact.svg" /><img width="100%" src="assets/activity.svg" alt="From 1 January to 29 December 2026, I made 204 GitHub contributions across 42 active days. Monthly totals from January to December were 1, 38, 76, 7, 10, 6, 21, 7, 13, 0, 14 and 11." /></picture></a>
+</p>
 
-<br /><br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VhoCheng/VhoCheng/output/github-contribution-grid-snake-dark.svg" />
+    <img width="100%" alt="An animated snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/VhoCheng/VhoCheng/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
-**Let’s connect around medical AI, MRI, and research ideas.**  
-[weihao_cheng@hdu.edu.cn](mailto:weihao_cheng@hdu.edu.cn) · [Academic homepage](https://vhocheng.github.io/)
+<p align="center">
+  💌 <b>Working on power grids or AI agents?</b> &nbsp; <a href="mailto:weihao_cheng@hdu.edu.cn">weihao_cheng@hdu.edu.cn</a>
+</p>
 
-<br />
-
-<img src="assets/footer.svg" width="100%" alt="Stay curious. Build carefully. Share openly." />
-
-</div>
+<p align="center"><img src="assets/grid-wave.svg" width="100%" alt="Stay curious. Build carefully. Share openly." /></p>

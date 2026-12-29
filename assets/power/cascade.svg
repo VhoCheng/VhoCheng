@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="640" height="232" role="img" aria-label="Cascade Risk Bounds — Bound the extra load lost when a different line is opened.">
+<title>Cascade Risk Bounds — Bound the extra load lost when a different line is opened.</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".34"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#fff9ee"/><stop offset="1" stop-color="#ffdcaa"/></linearGradient>
+<linearGradient id="edge" x2="1" y2=".7"><stop stop-color="#ffd4a1"/><stop offset=".64" stop-color="#ffd4a1"/><stop offset="1" stop-color="#ff963d" stop-opacity=".46"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset=".4" stop-color="#ffc142" stop-opacity=".6"/><stop offset="1" stop-color="#ff772a" stop-opacity=".65"/></linearGradient>
+<linearGradient id="depth"><stop stop-color="#ff963d" stop-opacity=".55"/><stop offset=".49" stop-color="#ffc142"/><stop offset=".51" stop-color="#ff9d26"/><stop offset="1" stop-color="#ff963d" stop-opacity=".65"/></linearGradient>
+<linearGradient id="fade" x2="1" y2="0"><stop stop-color="white" stop-opacity="0"/><stop offset="0.98" stop-color="white" stop-opacity="1"/></linearGradient>
+<mask id="soft"><rect width="640" height="232" fill="url(#fade)"/></mask>
+<linearGradient id="face" x1="0" y1="0" x2=".74" y2="1"><stop stop-color="#ffffff"/><stop offset=".35" stop-color="#ffc142"/><stop offset="1" stop-color="#ff772a"/></linearGradient>
+<linearGradient id="side" x2=".45" y2="1"><stop stop-color="#ff772a"/><stop offset="1" stop-color="#ba3606"/></linearGradient>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ba3606"/><stop offset="1" stop-color="#101c42"/></linearGradient>
+<radialGradient id="haze"><stop stop-color="#ff772a" stop-opacity=".68"/><stop offset="1" stop-color="#ff772a" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+<clipPath id="frame"><rect width="640" height="232" rx="26"/></clipPath>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.float{animation:bob 5.6s ease-in-out -0s infinite}
+.scan{animation:slide 5s ease-in-out infinite}
+.eyes{animation:wink 6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(2px)}50%{transform:translateY(-5px)}}
+@keyframes wink{0%,42%,48%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}
+@keyframes slide{0%,100%{transform:translateX(-43px)}50%{transform:translateX(50px)}}
+@media(prefers-reduced-motion:reduce){.float,.scan,.eyes{animation:none}}
+</style></defs>
+<g clip-path="url(#frame)">
+<rect width="640" height="232" fill="url(#bg)"/>
+<g mask="url(#soft)"><g transform="translate(530 112) scale(1)">
+<ellipse cy="10" rx="135" ry="145" fill="url(#haze)" opacity=".40"/>
+<path d="M-285 -253l570 286m0-286-570 286M-285 -221l570 286m0-286-570 286M-285 -189l570 286m0-286-570 286M-285 -157l570 286m0-286-570 286M-285 -125l570 286m0-286-570 286M-285 -93l570 286m0-286-570 286M-285 -61l570 286m0-286-570 286M-285 -29l570 286m0-286-570 286M-285 3l570 286m0-286-570 286M-285 35l570 286m0-286-570 286M-285 67l570 286m0-286-570 286M-285 99l570 286m0-286-570 286M-285 131l570 286m0-286-570 286M-285 163l570 286m0-286-570 286M-285 195l570 286m0-286-570 286M-285 227l570 286m0-286-570 286" stroke="#fff" fill="none" opacity=".76" stroke-width="1.5"/>
+<circle cy="5" r="98" fill="none" stroke="#fff" stroke-width="1.8" opacity=".8" stroke-dasharray="4 10"/>
+</g></g>
+<g transform="translate(530 112) scale(1)">
+<path fill="#ff772a" transform="translate(-78 -56) scale(0.5)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#ff772a" transform="translate(85 4) scale(0.7)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#ff772a" transform="translate(68 -85) scale(0.4)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#ff772a" transform="translate(-68 84) scale(0.3)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#ff772a" transform="translate(-7 -89) scale(0.22999999999999998)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#ff772a" transform="translate(46 76) scale(0.24)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#ff772a" transform="translate(-91 15) scale(0.3)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#ff772a" transform="translate(90 -35) scale(0.27999999999999997)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/>
+<ellipse cx="0" cy="63" rx="72" ry="28" fill="#ff772a" opacity=".42" filter="url(#glow)"/><path d="m-88 47 88 45 88-45-88-44Z" fill="url(#glass)" stroke="#ffffff" stroke-width="1.5"/><path d="M-88 47v9l88 45 88-45v-9L0 92Z" fill="url(#depth)" stroke="#ff772a" stroke-opacity=".58" stroke-width="1.5"/><path d="M-69 47 0 82 69 47 0 12Z" fill="none" stroke="white" stroke-width="1.5" opacity=".9"/><path d="M0 93v8" stroke="#ffc142"/><ellipse cx="0" cy="50" rx="54" ry="20" fill="url(#haze)"/><g stroke="#ffffff" stroke-width="1.5" fill="none"><path d="M-55 48 2 39l46-6M2 39l-24 18 35 8 35-32M-55 48l33 9" opacity=".72"/><ellipse cx="0" cy="42" rx="48" ry="19" stroke-dasharray="5 7" opacity=".65"/></g><circle cx="-55" cy="48" r="3" fill="#fff"/><circle cx="2" cy="39" r="3" fill="#fff"/><circle cx="48" cy="33" r="3" fill="#fff"/><circle cx="-22" cy="57" r="3" fill="#fff"/><circle cx="13" cy="65" r="3" fill="#fff"/><g class="float"><g transform="translate(0 -12) rotate(4)" stroke-linejoin="round">
+<path d="M11-66-47 10H-9L-25 68 52-19H9L37-66Z" transform="translate(8 3)" fill="#ff772a" stroke="#ff772a" stroke-width="4" opacity=".66" filter="url(#glow)"/>
+<path d="M11-66-47 10l11 6h19l-8 52 11 4L63-14l-11-5H21l27-42-11-5Z" fill="url(#side)" stroke="#ff772a" stroke-width="2"/>
+<path d="M11-66-47 10H-9L-25 68 52-19H9L37-66Z" fill="url(#face)" stroke="#ffedc5" stroke-width="3"/>
+<path d="M-47 10 9-19 37-66H11Z" fill="#fff6de" opacity=".47"/><path d="m-25 68 41-67 36-20Z" fill="#ffae38" opacity=".8"/></g></g>
+</g>
+<g text-anchor="start">
+<path d="M34 37h22m-22 8h14" stroke="#aa420e" stroke-width="3" stroke-linecap="round"/><text x="69" y="47" fill="#aa420e" font-size="17" letter-spacing="2.1" font-weight="bold">CASCADING FAILURES</text>
+<text x="33" y="109" fill="#10295b" font-size="36" letter-spacing="-1.08" font-weight="bold">Cascade Risk Bounds</text>
+<g transform="translate(406.6799951171875 88)" fill="none" stroke="#aa420e" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0 18 18 0M2 0h16v16"/></g>
+<text x="33" y="157" font-size="23" fill="#39506e">Bound the extra load lost when<tspan x="33" dy="33">a different line is opened.</tspan></text>
+</g>
+</g><rect x="1" y="1" width="638" height="230" fill="none" stroke="url(#edge)" stroke-width="2" rx="25"/>
+</svg>

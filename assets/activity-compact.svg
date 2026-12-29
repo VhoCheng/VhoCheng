@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 437" width="768" height="437" role="img" aria-label="1 Jan – 29 Dec 2026 · 204 contributions on 42 days. Monthly totals from January to December: 1, 38, 76, 7, 10, 6, 21, 7, 13, 0, 14, 11.">
+<title>1 Jan – 29 Dec 2026 · 204 contributions on 42 days. Monthly totals from January to December: 1, 38, 76, 7, 10, 6, 21, 7, 13, 0, 14, 11.</title>
+<defs>
+<style>
+ text{font-family:Arial,Helvetica,sans-serif}
+ .beam{stroke-dasharray:32 1560;stroke-dashoffset:80;animation:sweep 10s linear infinite}
+ @keyframes sweep{to{stroke-dashoffset:-1512}}
+ @media(prefers-reduced-motion:reduce){.beam{display:none}}
+</style>
+<linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#eff8ff"/><stop offset=".6" stop-color="#f7fcff"/><stop offset="1" stop-color="#f5f4ff"/></linearGradient>
+<linearGradient id="energy"><stop stop-color="#06b6ba"/><stop offset=".5" stop-color="#2a78fd"/><stop offset="1" stop-color="#935de1"/></linearGradient>
+<linearGradient id="mist" x2="0" y2="1"><stop stop-color="#00afee" stop-opacity=".28"/><stop offset="1" stop-color="#317cef" stop-opacity=".025"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="766" height="435" rx="24" fill="url(#sky)" stroke="#d0e2f5" stroke-width="2"/>
+<text x="40" y="56" text-anchor="start" fill="#1a57bc" font-size="23" font-weight="700" letter-spacing="2.5">01 JAN – 29 DEC 2026</text>
+ <text x="40" y="134" text-anchor="start" fill="#113364" font-size="62" font-weight="700" letter-spacing="0">204</text><text x="157" y="132" text-anchor="start" fill="#496485" font-size="29" font-weight="600" letter-spacing="0">contributions</text>
+ <path d="M404 84v52" stroke="#c5d7ef" stroke-width="2"/>
+ <text x="438" y="134" text-anchor="start" fill="#113364" font-size="62" font-weight="700" letter-spacing="0">42</text><text x="519" y="132" text-anchor="start" fill="#496485" font-size="29" font-weight="600" letter-spacing="0">active days</text>
+ <path d="M40 165H728" stroke="#d2e3f6" stroke-width="2"/>
+<path d="M45 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M106.64 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M168.27 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M229.91 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M291.55 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M353.18 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M414.82 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M476.45 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M538.09 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M599.73 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M661.36 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/><path d="M723 232V365" stroke="#ccddf1" stroke-width="1.5" stroke-dasharray="3 6"/>
+<path d="M45 365H723" stroke="#c9d9ee" stroke-width="1.6"/>
+<path d="M45 363 C75.82 363 75.82 301 106.64 301 C137.45 301 137.45 237 168.27 237 C199.09 237 199.09 353 229.91 353 C260.73 353 260.73 348 291.55 348 C322.36 348 322.36 355 353.18 355 C384 355 384 330 414.82 330 C445.63 330 445.63 353 476.45 353 C507.27 353 507.27 343 538.09 343 C568.91 343 568.91 365 599.73 365 C630.54 365 630.54 341 661.36 341 C692.18 341 692.18 346 723 346 L723 365 H45Z" fill="url(#mist)"/>
+<path d="M45 363 C75.82 363 75.82 301 106.64 301 C137.45 301 137.45 237 168.27 237 C199.09 237 199.09 353 229.91 353 C260.73 353 260.73 348 291.55 348 C322.36 348 322.36 355 353.18 355 C384 355 384 330 414.82 330 C445.63 330 445.63 353 476.45 353 C507.27 353 507.27 343 538.09 343 C568.91 343 568.91 365 599.73 365 C630.54 365 630.54 341 661.36 341 C692.18 341 692.18 346 723 346" fill="none" stroke="url(#energy)" stroke-width="5" stroke-linecap="round"/>
+<path class="beam" d="M45 363 C75.82 363 75.82 301 106.64 301 C137.45 301 137.45 237 168.27 237 C199.09 237 199.09 353 229.91 353 C260.73 353 260.73 348 291.55 348 C322.36 348 322.36 355 353.18 355 C384 355 384 330 414.82 330 C445.63 330 445.63 353 476.45 353 C507.27 353 507.27 343 538.09 343 C568.91 343 568.91 365 599.73 365 C630.54 365 630.54 341 661.36 341 C692.18 341 692.18 346 723 346" fill="none" stroke="#8bedff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="45" cy="363" r="10" fill="#008ea4" opacity=".11"/>
+ <circle cx="45" cy="363" r="6" fill="#008ea4" stroke="#fff" stroke-width="3"/>
+ <text x="45" y="344" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">1</text><text x="45" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Jan</text><circle cx="106.64" cy="301" r="10" fill="#009ec6" opacity=".11"/>
+ <circle cx="106.64" cy="301" r="6" fill="#009ec6" stroke="#fff" stroke-width="3"/>
+ <text x="106.64" y="282" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">38</text><text x="106.64" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Feb</text><circle cx="168.27" cy="237" r="16" fill="#ed7b25" opacity=".11"/>
+ <circle cx="168.27" cy="237" r="8" fill="#ed7b25" stroke="#fff" stroke-width="3"/>
+ <text x="168.27" y="218" text-anchor="middle" fill="#bf5714" font-size="25" font-weight="700" letter-spacing="0">76</text><text x="168.27" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Mar</text><circle cx="229.91" cy="353" r="10" fill="#0572d5" opacity=".11"/>
+ <circle cx="229.91" cy="353" r="6" fill="#0572d5" stroke="#fff" stroke-width="3"/>
+ <text x="229.91" y="334" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">7</text><text x="229.91" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Apr</text><circle cx="291.55" cy="348" r="10" fill="#096ad6" opacity=".11"/>
+ <circle cx="291.55" cy="348" r="6" fill="#096ad6" stroke="#fff" stroke-width="3"/>
+ <text x="291.55" y="329" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">10</text><text x="291.55" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">May</text><circle cx="353.18" cy="355" r="10" fill="#1769e6" opacity=".11"/>
+ <circle cx="353.18" cy="355" r="6" fill="#1769e6" stroke="#fff" stroke-width="3"/>
+ <text x="353.18" y="336" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">6</text><text x="353.18" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Jun</text><circle cx="414.82" cy="330" r="10" fill="#2361d9" opacity=".11"/>
+ <circle cx="414.82" cy="330" r="6" fill="#2361d9" stroke="#fff" stroke-width="3"/>
+ <text x="414.82" y="311" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">21</text><text x="414.82" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Jul</text><circle cx="476.45" cy="353" r="10" fill="#305def" opacity=".11"/>
+ <circle cx="476.45" cy="353" r="6" fill="#305def" stroke="#fff" stroke-width="3"/>
+ <text x="476.45" y="334" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">7</text><text x="476.45" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Aug</text><circle cx="538.09" cy="343" r="10" fill="#5658fa" opacity=".11"/>
+ <circle cx="538.09" cy="343" r="6" fill="#5658fa" stroke="#fff" stroke-width="3"/>
+ <text x="538.09" y="324" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">13</text><text x="538.09" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Sep</text><circle cx="599.73" cy="365" r="10" fill="#6653db" opacity=".11"/>
+ <circle cx="599.73" cy="365" r="6" fill="#6653db" stroke="#fff" stroke-width="3"/>
+ <text x="599.73" y="346" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">0</text><text x="599.73" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Oct</text><circle cx="661.36" cy="341" r="10" fill="#7054d8" opacity=".11"/>
+ <circle cx="661.36" cy="341" r="6" fill="#7054d8" stroke="#fff" stroke-width="3"/>
+ <text x="661.36" y="322" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">14</text><text x="661.36" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Nov</text><circle cx="723" cy="346" r="10" fill="#7945cf" opacity=".11"/>
+ <circle cx="723" cy="346" r="6" fill="#7945cf" stroke="#fff" stroke-width="3"/>
+ <text x="723" y="327" text-anchor="middle" fill="#113364" font-size="25" font-weight="700" letter-spacing="0">11</text><text x="723" y="406" text-anchor="middle" fill="#496485" font-size="22" font-weight="500" letter-spacing="0">Dec</text></svg>

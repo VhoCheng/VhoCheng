@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="36" viewBox="0 0 98 36" role="img" aria-label="Python">
+<title>Python</title>
+<defs><linearGradient id="cloud" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f2f9ff"/></linearGradient></defs>
+<rect x=".6" y=".6" width="96.8" height="34.8" rx="10.5" fill="url(#cloud)" stroke="#c9e0f2" stroke-width="1.2"/>
+<g transform="translate(9 6)"><path fill="#3476a9" fill-rule="evenodd" d="M11.85 1.1c-4.2 0-5.34 1.25-5.34 3.62v2.1h5.65v.94h-7.2C2.35 7.76 1 9.32 1 12.5s1.35 5.09 3.96 5.09h1v-2.5c0-2.25 1.42-3.68 3.81-3.68h4.55c2.1 0 3.08-1.26 3.08-3.05V4.72c0-2.37-1.36-3.62-5.55-3.62ZM9.53 3a1.08 1.08 0 1 1 0 2.16 1.08 1.08 0 1 1 0-2.16Z"/>
+<path transform="rotate(180 12 12)" fill="#ffca32" fill-rule="evenodd" d="M11.85 1.1c-4.2 0-5.34 1.25-5.34 3.62v2.1h5.65v.94h-7.2C2.35 7.76 1 9.32 1 12.5s1.35 5.09 3.96 5.09h1v-2.5c0-2.25 1.42-3.68 3.81-3.68h4.55c2.1 0 3.08-1.26 3.08-3.05V4.72c0-2.37-1.36-3.62-5.55-3.62ZM9.53 3a1.08 1.08 0 1 1 0 2.16 1.08 1.08 0 1 1 0-2.16Z"/></g>
+<text x="38.5" y="23" font-family="Arial,Helvetica,sans-serif" fill="#183e68" font-size="14" font-weight="700" letter-spacing="-.15">Python</text>
+</svg>

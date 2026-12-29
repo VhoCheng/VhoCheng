@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232" width="640" height="232" role="img" aria-label="DRAD-CF-MPC — Compare how well defenses limit service loss during malware attacks.">
+<title>DRAD-CF-MPC — Compare how well defenses limit service loss during malware attacks.</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".34"><stop stop-color="#ffffff"/><stop offset=".52" stop-color="#f2f7ff"/><stop offset="1" stop-color="#b4d5ff"/></linearGradient>
+<linearGradient id="edge" x2="1" y2=".7"><stop stop-color="#b3d2ff"/><stop offset=".64" stop-color="#b3d2ff"/><stop offset="1" stop-color="#2e7eea" stop-opacity=".46"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset=".4" stop-color="#74caff" stop-opacity=".6"/><stop offset="1" stop-color="#2981ff" stop-opacity=".65"/></linearGradient>
+<linearGradient id="depth"><stop stop-color="#2e7eea" stop-opacity=".55"/><stop offset=".49" stop-color="#74caff"/><stop offset=".51" stop-color="#3482fe"/><stop offset="1" stop-color="#2e7eea" stop-opacity=".65"/></linearGradient>
+<linearGradient id="fade" x2="1" y2="0"><stop stop-color="white" stop-opacity="0"/><stop offset="0.98" stop-color="white" stop-opacity="1"/></linearGradient>
+<mask id="soft"><rect width="640" height="232" fill="url(#fade)"/></mask>
+<linearGradient id="face" x1="0" y1="0" x2=".74" y2="1"><stop stop-color="#ffffff"/><stop offset=".35" stop-color="#74caff"/><stop offset="1" stop-color="#2981ff"/></linearGradient>
+<linearGradient id="side" x2=".45" y2="1"><stop stop-color="#2981ff"/><stop offset="1" stop-color="#1d49c6"/></linearGradient>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d49c6"/><stop offset="1" stop-color="#101c42"/></linearGradient>
+<radialGradient id="haze"><stop stop-color="#2981ff" stop-opacity=".68"/><stop offset="1" stop-color="#2981ff" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+<clipPath id="frame"><rect width="640" height="232" rx="26"/></clipPath>
+<style>
+text{font-family:Arial,Helvetica,sans-serif}
+.float{animation:bob 5.6s ease-in-out -1.8s infinite}
+.scan{animation:slide 5s ease-in-out infinite}
+.eyes{animation:wink 6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(2px)}50%{transform:translateY(-5px)}}
+@keyframes wink{0%,42%,48%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}
+@keyframes slide{0%,100%{transform:translateX(-43px)}50%{transform:translateX(50px)}}
+@media(prefers-reduced-motion:reduce){.float,.scan,.eyes{animation:none}}
+</style></defs>
+<g clip-path="url(#frame)">
+<rect width="640" height="232" fill="url(#bg)"/>
+<g mask="url(#soft)"><g transform="translate(530 112) scale(1)">
+<ellipse cy="10" rx="135" ry="145" fill="url(#haze)" opacity=".40"/>
+<path d="M-285 -253l570 286m0-286-570 286M-285 -221l570 286m0-286-570 286M-285 -189l570 286m0-286-570 286M-285 -157l570 286m0-286-570 286M-285 -125l570 286m0-286-570 286M-285 -93l570 286m0-286-570 286M-285 -61l570 286m0-286-570 286M-285 -29l570 286m0-286-570 286M-285 3l570 286m0-286-570 286M-285 35l570 286m0-286-570 286M-285 67l570 286m0-286-570 286M-285 99l570 286m0-286-570 286M-285 131l570 286m0-286-570 286M-285 163l570 286m0-286-570 286M-285 195l570 286m0-286-570 286M-285 227l570 286m0-286-570 286" stroke="#fff" fill="none" opacity=".76" stroke-width="1.5"/>
+<circle cy="5" r="98" fill="none" stroke="#fff" stroke-width="1.8" opacity=".8" stroke-dasharray="4 10"/>
+</g></g>
+<g transform="translate(530 112) scale(1)">
+<path fill="#2981ff" transform="translate(-78 -56) scale(0.5)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#2981ff" transform="translate(85 4) scale(0.7)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#2981ff" transform="translate(68 -85) scale(0.4)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#2981ff" transform="translate(-68 84) scale(0.3)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#2981ff" transform="translate(-7 -89) scale(0.22999999999999998)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#2981ff" transform="translate(46 76) scale(0.24)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#2981ff" transform="translate(-91 15) scale(0.3)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/><path fill="#2981ff" transform="translate(90 -35) scale(0.27999999999999997)" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12"/>
+<ellipse cx="0" cy="63" rx="72" ry="28" fill="#2981ff" opacity=".42" filter="url(#glow)"/><path d="m-88 47 88 45 88-45-88-44Z" fill="url(#glass)" stroke="#ffffff" stroke-width="1.5"/><path d="M-88 47v9l88 45 88-45v-9L0 92Z" fill="url(#depth)" stroke="#2981ff" stroke-opacity=".58" stroke-width="1.5"/><path d="M-69 47 0 82 69 47 0 12Z" fill="none" stroke="white" stroke-width="1.5" opacity=".9"/><path d="M0 93v8" stroke="#74caff"/><ellipse cx="0" cy="50" rx="54" ry="20" fill="url(#haze)"/><g fill="none" stroke="#74caff" stroke-width="1.5" opacity=".7"><path d="M-61 49-31 34-15 42m74 5-27 14-28-13m-61 9 30 13 12-7"/></g><g class="float"><g transform="translate(0 -14) rotate(6)" stroke-linejoin="round">
+<path d="M0-69C19-55 39-49 58-48L58-5C56 28 38 54 0 72Q-45 44-52 1L-54-44Z" fill="#2981ff" filter="url(#glow)" opacity=".8"/>
+<path d="M-2-69 12-66Q32-51 65-46V-8Q62 46 8 74L-2 72Z" fill="url(#side)" stroke="#2981ff" stroke-width="2.3"/>
+<path d="M-4-70Q22-50 54-47V-10Q52 41-4 72Q-57 43-61-10V-47Q-31-49-4-70Z" fill="url(#face)" stroke="#f9ffff" stroke-width="2.8"/>
+<path d="M-4-57Q19-42 43-38V-9Q40 32-4 59Q-47 33-50-9V-38Q-23-43-4-57Z" fill="url(#side)" stroke="#e7f8ff" stroke-width="1.5"/>
+<path d="M-4-55Q-24-43-49-37v29Q-46 32-4 57Z" fill="#69ccff" opacity=".49"/>
+<path d="m-29-1 18 18 32-37" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round"/></g></g>
+</g>
+<g text-anchor="start">
+<path d="M34 37h22m-22 8h14" stroke="#1855c8" stroke-width="3" stroke-linecap="round"/><text x="69" y="47" fill="#1855c8" font-size="17" letter-spacing="2.1" font-weight="bold">CYBER–PHYSICAL SECURITY</text>
+<text x="33" y="109" fill="#10295b" font-size="36" letter-spacing="-1.08" font-weight="bold">DRAD-CF-MPC</text>
+<g transform="translate(293.1600067138672 88)" fill="none" stroke="#1855c8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M0 18 18 0M2 0h16v16"/></g>
+<text x="33" y="157" font-size="23" fill="#39506e">Compare how well defenses limit<tspan x="33" dy="33">service loss during malware attacks.</tspan></text>
+</g>
+</g><rect x="1" y="1" width="638" height="230" fill="none" stroke="url(#edge)" stroke-width="2" rx="25"/>
+</svg>
