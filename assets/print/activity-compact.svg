@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="378" viewBox="0 0 325 189" role="img" aria-label="GitHub contributions, 1 Jan – 29 Dec 2026. 205 contributions · 43 active days. Jan 2026: 1. Feb 2026: 38. Mar 2026: 76. Apr 2026: 7. May 2026: 10. Jun 2026: 6. Jul 2026: 21. Aug 2026: 7. Sep 2026: 13. Oct 2026: 0. Nov 2026: 14. Dec 2026: 12.">
+<title>GitHub contributions, 1 Jan – 29 Dec 2026. 205 contributions · 43 active days. Jan 2026: 1. Feb 2026: 38. Mar 2026: 76. Apr 2026: 7. May 2026: 10. Jun 2026: 6. Jul 2026: 21. Aug 2026: 7. Sep 2026: 13. Oct 2026: 0. Nov 2026: 14. Dec 2026: 12.</title>
+<defs><linearGradient id="water" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#378c80" stop-opacity=".44"/><stop offset=".66" stop-color="#76bcad" stop-opacity=".29"/><stop offset="1" stop-color="#86c7b6" stop-opacity=".12"/></linearGradient>
+<style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wake,.glint{stroke-dasharray:54 1100;stroke-dashoffset:62;opacity:0;animation:pass 14s linear -1.2s infinite}
+.glint{stroke-dasharray:12 1142;animation-delay:-1.62s}
+@keyframes pass{
+ 0%{stroke-dashoffset:62;opacity:0}
+ 6%{opacity:.94}
+ 70%{opacity:.94}
+ 78%,100%{stroke-dashoffset:-1015;opacity:0}
+}
+.ripple{animation:ring 8.7s ease-out -1.1s infinite;opacity:0}
+@keyframes ring{0%,41%,100%{opacity:0;transform:scale(1)}
+ 6%{opacity:.53}40%{opacity:0;transform:scale(2.45)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></defs>
+<rect width="325" height="189" fill="#f4f8f6"/>
+<text x="310" y="23" font-size="13.5" fill="#446968" font-weight="400" text-anchor="end">1 Jan – 29 Dec 2026</text>
+<text x="310" y="48" font-size="17.6" fill="#173e47" font-weight="600" text-anchor="end">205 contributions · 43 active days</text>
+<path d="M17 156.079C25.818 144.719 34.636 133.511 43.455 122C52.273 110.489 61.091 87 69.909 87C78.727 87 87.545 150.553 96.364 150.553C105.182 150.553 114 147.789 122.818 147.789C131.636 147.789 140.455 151.474 149.273 151.474C158.091 151.474 166.909 137.658 175.727 137.658C184.545 137.658 193.364 150.553 202.182 150.553C211 150.553 219.818 145.026 228.636 145.026C237.455 145.026 246.273 157 255.091 157C263.909 157 272.727 144.105 281.545 144.105C290.364 144.105 299.182 145.333 308 145.947V157H17Z" fill="url(#water)"/>
+<path d="M17 157H308" stroke="#327b77" stroke-width=".75" opacity=".25"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17 156.079C25.818 144.719 34.636 133.511 43.455 122C52.273 110.489 61.091 87 69.909 87C78.727 87 87.545 150.553 96.364 150.553C105.182 150.553 114 147.789 122.818 147.789C131.636 147.789 140.455 151.474 149.273 151.474C158.091 151.474 166.909 137.658 175.727 137.658C184.545 137.658 193.364 150.553 202.182 150.553C211 150.553 219.818 145.026 228.636 145.026C237.455 145.026 246.273 157 255.091 157C263.909 157 272.727 144.105 281.545 144.105C290.364 144.105 299.182 145.333 308 145.947" stroke="#327b77" stroke-width="1.55"/>
+<path class="wake" d="M17 156.079C25.818 144.719 34.636 133.511 43.455 122C52.273 110.489 61.091 87 69.909 87C78.727 87 87.545 150.553 96.364 150.553C105.182 150.553 114 147.789 122.818 147.789C131.636 147.789 140.455 151.474 149.273 151.474C158.091 151.474 166.909 137.658 175.727 137.658C184.545 137.658 193.364 150.553 202.182 150.553C211 150.553 219.818 145.026 228.636 145.026C237.455 145.026 246.273 157 255.091 157C263.909 157 272.727 144.105 281.545 144.105C290.364 144.105 299.182 145.333 308 145.947" pathLength="1000" stroke="#71bcb0" stroke-width="1.2" opacity="0"/>
+<path class="glint" d="M17 156.079C25.818 144.719 34.636 133.511 43.455 122C52.273 110.489 61.091 87 69.909 87C78.727 87 87.545 150.553 96.364 150.553C105.182 150.553 114 147.789 122.818 147.789C131.636 147.789 140.455 151.474 149.273 151.474C158.091 151.474 166.909 137.658 175.727 137.658C184.545 137.658 193.364 150.553 202.182 150.553C211 150.553 219.818 145.026 228.636 145.026C237.455 145.026 246.273 157 255.091 157C263.909 157 272.727 144.105 281.545 144.105C290.364 144.105 299.182 145.333 308 145.947" pathLength="1000" stroke="#fff4c8" stroke-width="1.3" opacity="0"/>
+</g>
+<g transform="translate(17 156.079)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="15.817" y="147.579" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">1</text>
+<text x="17" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Jan</text>
+<g transform="translate(43.455 122)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="39.455" y="112.08" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">38</text>
+<text x="43.455" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Feb</text>
+<g transform="translate(69.909 87)">
+<circle class="ripple" r="3.85" stroke="#d3a04f" opacity="0" stroke-width=".85" fill="none"/>
+<circle r="3.25" fill="#cb8831" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="71.854" y="78.5" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">76</text>
+<text x="69.909" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Mar</text>
+<g transform="translate(96.364 150.553)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="97.226" y="142.053" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">7</text>
+<text x="96.364" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Apr</text>
+<g transform="translate(122.818 147.789)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="122.865" y="139.289" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">10</text>
+<text x="122.818" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">May</text>
+<g transform="translate(149.273 151.474)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="149.129" y="142.974" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">6</text>
+<text x="149.273" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Jun</text>
+<g transform="translate(175.727 137.658)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="175.681" y="129.158" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">21</text>
+<text x="175.727" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Jul</text>
+<g transform="translate(202.182 150.553)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="202.286" y="142.053" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">7</text>
+<text x="202.182" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Aug</text>
+<g transform="translate(228.636 145.026)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="228.961" y="136.526" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">13</text>
+<text x="228.636" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Sep</text>
+<g transform="translate(255.091 157)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="255.078" y="148.5" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">0</text>
+<text x="255.091" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Oct</text>
+<g transform="translate(281.545 144.105)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="280.962" y="135.605" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">14</text>
+<text x="281.545" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Nov</text>
+<g transform="translate(308 145.947)">
+<circle r="2.5" fill="#327b77" stroke="#f4f8f6" stroke-width="2.2" paint-order="stroke fill"/></g>
+<text x="308.155" y="137.447" font-size="12.5" fill="#173e47" font-weight="600" text-anchor="middle">12</text>
+<text x="308" y="176" font-size="11.5" fill="#446968" font-weight="400" text-anchor="middle">Dec</text>
+</svg>
