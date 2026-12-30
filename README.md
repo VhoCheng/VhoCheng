@@ -25,11 +25,34 @@ I also work on biomedical signal and image processing for **smart healthcare**. 
 ## Open-source projects
 
 <p align="center">
-  <a href="https://github.com/VhoCheng/corrective-switching-cascade-bounds"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/cascade-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/cascade-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/cascade-compact.svg" /><img src="assets/print/cascade.svg" width="100%" alt="Cascade Risk Bounds — Compare unserved load under different switching actions and uncertain relay settings." /></picture></a> <br />
-  <a href="https://github.com/VhoCheng/PhysChronoGrid-Agent"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/agent-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/agent-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/agent-compact.svg" /><img src="assets/print/agent.svg" width="100%" alt="PhysChronoGrid-Agent — Check restoration plans with AC power flow and draft operator notes." /></picture></a> <br />
-  <a href="https://github.com/VhoCheng/DRAD-CF-MPC"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/defense-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/defense-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/defense-compact.svg" /><img src="assets/print/defense.svg" width="100%" alt="DRAD-CF-MPC — Compare how different defenses protect power service from malware." /></picture></a> <br />
-  <a href="https://github.com/VhoCheng/GridChart"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/charts-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/charts-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/charts-compact.svg" /><img src="assets/print/charts.svg" width="100%" alt="GridChart — Check whether voltage and current plots could come from one meter." /></picture></a>
+  <a href="https://github.com/VhoCheng/corrective-switching-cascade-bounds"><picture><source media="(max-width: 720px)" srcset="assets/print/cascade-compact.svg" /><img src="assets/print/cascade.svg" width="100%" alt="Cascade Risk Bounds — Screen feasible switching actions, simulate overload cascades and bound the additional load at risk under uncertain relay settings." /></picture></a> <br />
+  <a href="https://github.com/VhoCheng/PhysChronoGrid-Agent"><picture><source media="(max-width: 720px)" srcset="assets/print/agent-compact.svg" /><img src="assets/print/agent.svg" width="100%" alt="PhysChronoGrid-Agent — Compare the load restored after three possible inspection reports when a second fault may be hidden." /></picture></a> <br />
+  <a href="https://github.com/VhoCheng/DRAD-CF-MPC"><picture><source media="(max-width: 720px)" srcset="assets/print/defense-compact.svg" /><img src="assets/print/defense.svg" width="100%" alt="DRAD-CF-MPC — Compare defense policies from the same cyber–physical state and evaluate service degradation and recovery." /></picture></a> <br />
+  <a href="https://github.com/VhoCheng/GridChart"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/charts-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/charts-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/charts-compact.svg" /><img src="assets/print/charts.svg" width="100%" alt="GridChart — Check for inconsistent sources in power grid plots. Original line 20 and 21 frequency and current traces." /></picture></a>
 </p>
+
+<details>
+<summary><b>View the four original figures</b></summary>
+
+**Cascade Risk Bounds** · From a feasible switching action to a bound on additional unserved load.
+
+<img src="assets/plots/cascade.png" alt="Three steps for screening a line switch. Check feasibility, simulate paired overload cascades, then classify the risk bound against a loss allowance." width="100%" />
+
+**PhysChronoGrid-Agent** · In this feeder, confirming that line e₁ is healthy lets the crew restore P₁ in addition to P₀. Checking e₂ alone leaves the pickup unchanged.
+
+<img src="assets/plots/agent.png" alt="The feeder after tie closure with no report, a healthy e2 or a healthy e1. Only the third case restores both P0 and P1." width="100%" />
+
+**DRAD-CF-MPC** · The controller compares defense policies from the same observed state, then checks the resulting service loss and recovery.
+
+<img src="assets/plots/defense.png" alt="DRAD-CF-MPC framework, from dynamic risk assessment and counterfactual policy evaluation to physical service degradation and recovery control." width="100%" />
+
+**GridChart** · Two lines can share a frequency trace while carrying different currents.
+
+<img src="assets/plots/charts-identification.png" alt="Frequency and current on lines 20 and 21, and the candidate sources under panel substitution." width="100%" />
+
+[Figure and logo sources](assets/SOURCES.md)
+
+</details>
 
 <details>
 <summary><b>IEEE 57</b> · What if line 3 trips?</summary>
@@ -54,16 +77,16 @@ The largest difference came when line 15 tripped next. Keeping line 32 closed le
 ## Selected publications
 
 <p align="center">
-  <a href="https://www.sciencedirect.com/science/article/pii/S0951832026018697"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/ress-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/ress-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/ress-compact.svg" /><img width="100%" src="assets/print/ress.svg" alt="Closed-loop delay-aware resilience assessment of cyber–physical power systems under cascading failures — Reliability Engineering &amp; System Safety · June 2027 issue · Article" /></picture></a> <br />
-  <a href="https://www.acpjournals.org/doi/full/10.7326/ANNALS-26-03992"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/annals-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/annals-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/annals-compact.svg" /><img width="100%" src="assets/print/annals.svg" alt="Artificial Intelligence–Assisted Data Extraction With a Large Language Model — Annals of Internal Medicine · 2026 · Letter" /></picture></a> <br />
-  <a href="https://doi.org/10.1073/pnas.2529610122"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/pnas-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/pnas-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/pnas-compact.svg" /><img width="100%" src="assets/print/pnas.svg" alt="Integrating generative AI and physical tests to strengthen claims about emergent phenomena — PNAS · 2025 · Letter" /></picture></a>
+  <a href="https://www.sciencedirect.com/science/article/pii/S0951832026018697"><picture><source media="(max-width: 720px)" srcset="assets/print/ress-compact.svg" /><img width="100%" src="assets/print/ress.svg" alt="Closed-loop delay-aware resilience assessment of cyber–physical power systems under cascading failures — Reliability Engineering &amp; System Safety · June 2027 issue · Article" /></picture></a> <br />
+  <a href="https://www.acpjournals.org/doi/full/10.7326/ANNALS-26-03992"><picture><source media="(max-width: 720px)" srcset="assets/print/annals-compact.svg" /><img width="100%" src="assets/print/annals.svg" alt="Artificial Intelligence–Assisted Data Extraction With a Large Language Model — Annals of Internal Medicine · 2026 · Letter" /></picture></a> <br />
+  <a href="https://doi.org/10.1073/pnas.2529610122"><picture><source media="(max-width: 720px)" srcset="assets/print/pnas-compact.svg" /><img width="100%" src="assets/print/pnas.svg" alt="Integrating generative AI and physical tests to strengthen claims about emergent phenomena — PNAS · 2025 · Letter" /></picture></a>
 </p>
 
 ### Manuscripts
 
 <p align="center">
-  <a href="https://github.com/VhoCheng/DRAD-CF-MPC"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/tnse-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/tnse-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/tnse-compact.svg" /><img width="100%" src="assets/print/tnse.svg" alt="Safe-Guarded Counterfactual Defense for Malware-Resilient Cyber–Physical Power Systems — IEEE TNSE · Major revision · View code" /></picture></a> <br />
-  <a href="https://github.com/VhoCheng/corrective-switching-cascade-bounds"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/csf-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/csf-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/csf-compact.svg" /><img width="100%" src="assets/print/csf.svg" alt="Bounding Cascading Failure Risk for Corrective Switching in Power Grids Under Uncertain Relay Settings — Chaos, Solitons &amp; Fractals · Submitted · View code" /></picture></a>
+  <a href="https://github.com/VhoCheng/DRAD-CF-MPC"><picture><source media="(max-width: 720px)" srcset="assets/print/tnse-compact.svg" /><img width="100%" src="assets/print/tnse.svg" alt="Safe-Guarded Counterfactual Defense for Malware-Resilient Cyber–Physical Power Systems — IEEE TNSE · Major revision · View code" /></picture></a> <br />
+  <a href="https://github.com/VhoCheng/corrective-switching-cascade-bounds"><picture><source media="(max-width: 720px)" srcset="assets/print/csf-compact.svg" /><img width="100%" src="assets/print/csf.svg" alt="Bounding Cascading Failure Risk for Corrective Switching in Power Grids Under Uncertain Relay Settings — Chaos, Solitons &amp; Fractals · Submitted · View code" /></picture></a>
 </p>
 
 <details>
@@ -125,7 +148,7 @@ I also work on MRI reconstruction, multimodal diagnosis and clinical reasoning.
 ## Experience & service
 
 <p align="center">
-  <a href="https://vhocheng.github.io/#experience"><picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/path-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/path-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/path-compact.svg" /><img width="100%" src="assets/print/path.svg" alt="2024 · Began my undergraduate studies at HDU. 2025 · First-author letter in PNAS. 2026 · MICCAI Reviewer Honorable Mention. 2027 · ICLR conference reviewer." /></picture></a>
+  <a href="https://vhocheng.github.io/#experience"><picture><source media="(max-width: 720px)" srcset="assets/print/path-compact.svg" /><img width="100%" src="assets/print/path.svg" alt="2024 · Began my undergraduate studies at HDU. 2025 · First-author letter in PNAS. 2026 · MICCAI Reviewer Honorable Mention. 2027 · ICLR conference reviewer." /></picture></a>
 </p>
 
 I joined the School of Communication Engineering at Hangzhou Dianzi University in 2024. I work with **Huihui Ye**, **Haicheng Tu** and **Feiwei Qin**, my academic advisors.
@@ -165,7 +188,7 @@ I joined the School of Communication Engineering at Hangzhou Dianzi University i
 ### Tools I use
 
 <p align="center">
-  <picture><source media="(max-width: 720px) and (prefers-reduced-motion: reduce)" srcset="assets/print/tools-compact-still.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="assets/print/tools-still.svg" /><source media="(max-width: 720px)" srcset="assets/print/tools-compact.svg" /><img src="assets/print/tools.svg" width="100%" alt="Python, PyTorch, Hugging Face, LangChain, Git, Docker and Linux" /></picture>
+  <picture><source media="(max-width: 720px)" srcset="assets/print/tools-compact.svg" /><img src="assets/print/tools.svg" width="100%" alt="Python, PyTorch, Hugging Face, LangChain, Git, Docker and Linux" /></picture>
 </p>
 
 ### GitHub activity
